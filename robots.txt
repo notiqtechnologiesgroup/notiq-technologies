@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://notiqtechnologiesgroup.github.io/notiq-technologies/sitemap.xml
