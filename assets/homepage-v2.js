@@ -1,5 +1,26 @@
 
-// Notiq — nav toggle + gentle reveals + sticky CTA. No tracking, no third-party scripts.
+// Notiq — nav toggle + gentle reveals + sticky CTA.
+// GA4 lead tracking: email clicks and successful contact-form submissions.
+(function(){
+  function track(eventName,params){
+    if(typeof window.gtag!=='function')return;
+    var payload=params||{};
+    payload.page_location=window.location.href;
+    payload.page_title=document.title;
+    payload.transport_type='beacon';
+    window.gtag('event',eventName,payload);
+  }
+  window.NOTIQ_TRACK=track;
+  document.addEventListener('click',function(e){
+    var link=e.target&&e.target.closest?e.target.closest('a[href^="mailto:"]'):null;
+    if(!link)return;
+    track('email_click',{
+      link_url:link.getAttribute('href')||'',
+      link_text:(link.textContent||'').trim().replace(/\s+/g,' ').slice(0,120),
+      cta_location:link.closest('footer')?'footer':(link.closest('header')?'header':'page')
+    });
+  });
+})();
 (function(){
   var burger=document.querySelector('.burger'),nav=document.querySelector('.menu-panel')||document.querySelector('.nav nav');
   function setMenuState(open){
@@ -506,6 +527,13 @@ window.NOTIQ_FORM_CONFIG={
         });
       }).then(function(){
         succeeded=true;
+        if(kind==='contact'&&typeof window.NOTIQ_TRACK==='function'){
+          window.NOTIQ_TRACK('form_submit',{
+            form_id:form.id||'contact-form',
+            form_name:'contact',
+            form_destination:cfg.endpoint||''
+          });
+        }
         form.reset();
         if(label)label.textContent=kind==='newsletter'?'Subscribed ✓':'Sent ✓';
         setStatus(form,'success',kind==='newsletter'
