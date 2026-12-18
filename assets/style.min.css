@@ -23,3 +23,5 @@ body.home-page .pillars.pillars-full-grid,.blog-grid,.work-grid,.price-grid,.val
 @media(max-width:640px){.contact-cards .big,.contact-card .big,article .big{font-size:.86rem!important}.author-articles{grid-template-columns:1fr}}
 
 .author-articles .tag{display:flex;flex-direction:column;gap:8px;text-align:left}.author-articles small{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.65}.author-articles strong{font-size:18px;line-height:1.35}.author-articles span{font-size:14px;line-height:1.55;opacity:.78}
+
+.author-articles .tag{color:#111!important}.author-articles small,.author-articles strong,.author-articles span{display:block!important;color:#111!important;visibility:visible!important;opacity:1!important}
