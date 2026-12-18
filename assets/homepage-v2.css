@@ -116,3 +116,5 @@ section.nq-services-section{content-visibility:visible;contain-intrinsic-size:no
 .nq2-body .nq2-title{display:block;margin:0;min-height:52px;font-size:23px;line-height:26px;font-weight:700;letter-spacing:-.02em;color:#111111;text-wrap:balance;overflow-wrap:break-word}
 footer{color:#D7EDFA!important}
 footer .foot-watermark{color:rgba(255,255,255,.42)!important}
+
+.ai-card .ai-card-title{font-size:20px;line-height:26px;font-weight:700;margin:0 0 10px;color:#111111}
