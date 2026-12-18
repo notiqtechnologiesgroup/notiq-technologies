@@ -14,3 +14,10 @@ body.home-page .pillars.pillars-full-grid,.blog-grid,.work-grid,.price-grid,.val
 .ai-card{border:1px solid rgba(18,53,91,.14);border-radius:18px;padding:20px;background:#fff}
 .author-articles a{display:block;padding:16px 18px;margin:10px 0;border:1px solid rgba(18,53,91,.14);border-radius:16px;background:#fff;text-decoration:none;font-weight:700}
 @media(max-width:640px){.ai-section{padding:48px 0}.giant-mail{font-size:clamp(1.15rem,7vw,1.8rem)}}
+
+/* 18 Dec 2026 verification fixes v2 */
+.hero *, .hero .reveal, section:first-of-type .reveal{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
+.contact-cards .big, .contact-card .big, article .big{font-size:clamp(.82rem,1.35vw,1.05rem)!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:keep-all!important;letter-spacing:-.02em}
+.author-articles{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.author-articles a{display:flex!important;align-items:center;min-height:92px;padding:20px!important;border-radius:18px!important;box-shadow:0 10px 30px rgba(18,53,91,.08);font-size:1rem;line-height:1.35}
+@media(max-width:640px){.contact-cards .big,.contact-card .big,article .big{font-size:.86rem!important}.author-articles{grid-template-columns:1fr}}
