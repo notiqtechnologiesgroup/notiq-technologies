@@ -13,17 +13,13 @@ body.home-page .pillars.pillars-full-grid,.blog-grid,.work-grid,.price-grid,.val
 @media(max-width:1100px){body.home-page .pillars.pillars-full-grid>article.pillar>.pillar-body{padding-left:16px!important;padding-right:16px!important}body.home-page .pillars.pillars-full-grid>article.pillar>.pillar-body>.tags{gap:3px!important}body.home-page .pillars.pillars-full-grid>article.pillar>.pillar-body>.tags>.tag{font-size:10.5px!important;padding:0 5px!important;min-height:26px!important}}
 body.home-page .pillars.pillars-full-grid,.blog-grid,.work-grid,.price-grid,.values,.contact-cards,section:not(.process-blue) .steps,.faq{padding-bottom:100px!important}@media(max-width:1100px){body.home-page .pillars.pillars-full-grid,.blog-grid,.work-grid,.price-grid,.values,.contact-cards,section:not(.process-blue) .steps,.faq{padding-bottom:80px!important}}@media(max-width:900px){body.home-page .pillars.pillars-full-grid,.blog-grid,.work-grid,.price-grid,.values,.contact-cards,section:not(.process-blue) .steps,.faq{padding-bottom:64px!important}}@media(max-width:640px){body.home-page .pillars.pillars-full-grid,.blog-grid,.work-grid,.price-grid,.values,.contact-cards,section:not(.process-blue) .steps,.faq{padding-bottom:48px!important}}@media print{body.home-page .pillars.pillars-full-grid,.blog-grid,.work-grid,.price-grid,.values,.contact-cards,section:not(.process-blue) .steps,.faq{padding-bottom:0!important}}
 @media(max-width:1100px){body.home-page .pillars-grey-panel{padding:32px 32px 80px!important;border-radius:32px!important}}@media(max-width:900px){body.home-page .pillars-grey-panel{padding:28px 28px 64px!important;border-radius:28px!important}}@media(max-width:640px){body.home-page .pillars-grey-panel{padding:24px 24px 48px!important;border-radius:24px!important}}body.home-page .pillars-grey-panel{padding:40px!important}@media(max-width:1100px){body.home-page .pillars-grey-panel{padding:32px!important;border-radius:32px!important}}@media(max-width:900px){body.home-page .pillars-grey-panel{padding:28px!important;border-radius:28px!important}}@media(max-width:640px){body.home-page .pillars-grey-panel{padding:24px!important;border-radius:24px!important}}@media print{body.home-page .pillars-grey-panel{background:#fff!important;border:0!important;padding:0!important;box-shadow:none!important}}body.home-page .pillars.pillars-full-grid>article.pillar>.pillar-body>.tags{display:flex!important;flex-wrap:nowrap!important;gap:4px!important;align-items:center!important}body.home-page .pillars.pillars-full-grid>article.pillar>.pillar-body>.tags>.tag{font-size:12.5px!important;padding:0 8px!important;min-height:30px!important;white-space:nowrap!important;flex:0 1 auto!important}body.home-page .pillars-grey-panel{padding:40px 40px 64px!important}@media(max-width:1100px){body.home-page .pillars-grey-panel{padding:32px 32px 52px!important;border-radius:32px!important}}@media(max-width:900px){body.home-page .pillars-grey-panel{padding:28px 28px 46px!important;border-radius:28px!important}}@media(max-width:640px){body.home-page .pillars-grey-panel{padding:24px 24px 40px!important;border-radius:24px!important}}@media print{body.home-page .pillars-grey-panel{background:#FFFFFF!important;border:0!important;padding:0!important;box-shadow:none!important}}
-/* V10: remove grey rounded rectangle behind pillar cards; preserve spacing/layout/tags. */
+
 body.home-page .pillars-grey-panel{background:transparent!important;border:0!important;border-radius:0!important;padding:0 0 64px!important;margin-top:80px!important;box-shadow:none!important;box-sizing:border-box!important}body.home-page .pillars-grey-panel>.pillars.pillars-full-grid{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;margin-top:0!important;box-shadow:none!important}
 
-/* Dashboard section container inset: heading, copy and dashboard share
-   the same inner left/right edge as padded homepage sections. */
+
 body.home-page .dashboards-section>.wrap{padding-inline:0!important;box-sizing:border-box!important}
 .home-page .hero-phone{--phone-frame-radius:38px;--phone-bezel:11px;--phone-screen-radius:calc(var(--phone-frame-radius) - var(--phone-bezel));padding:var(--phone-bezel)!important;border-radius:var(--phone-frame-radius)!important;overflow:hidden!important;isolation:isolate}.home-page .hero-phone::before{border-radius:var(--phone-frame-radius)!important}.home-page .hero-phone-screen{position:relative;z-index:1;display:flex;flex:1 1 auto;flex-direction:column;gap:10px;width:100%;min-height:0;overflow:hidden;border-radius:var(--phone-screen-radius);background:#010E18;clip-path:inset(0 round var(--phone-screen-radius));transform:translateZ(0)}.home-page .hero-phone-screen>img{flex:1 1 auto;width:100%;height:auto;min-height:0;display:block;object-fit:cover;border-radius:var(--phone-screen-radius) var(--phone-screen-radius) 20px 20px}.home-page .hero-phone-screen>.hero-phone-card,.home-page .hero-phone-screen>.hero-phone-metric{flex:none;margin-top:0}.home-page .hero-phone-screen>.hero-phone-metric{border-radius:18px 18px var(--phone-screen-radius) var(--phone-screen-radius)}@media(max-width:640px){.home-page .hero-phone{--phone-frame-radius:32px;--phone-bezel:9px;padding:var(--phone-bezel)!important}.home-page .hero-phone-screen{gap:8px}.home-page .hero-phone-screen>img{border-radius:var(--phone-screen-radius) var(--phone-screen-radius) 17px 17px}.home-page .hero-phone-screen>.hero-phone-metric{border-radius:16px 16px var(--phone-screen-radius) var(--phone-screen-radius)}}
-body.home-page section.dashboards-section{padding-top:48px!important}@media(max-width:640px){body.home-page section.dashboards-section{padding-top:40px!important}}/* ===== SERVICES SECTION — new image cards (12 Dec 2026) =====
-   Built from scratch: narrower image-led cards, native scroll-snap.
-   content-visibility stays visible so full-page captures cannot
-   reserve a blank placeholder height for this section. */
+body.home-page section.dashboards-section{padding-top:48px!important}@media(max-width:640px){body.home-page section.dashboards-section{padding-top:40px!important}}
 section.nq-services-section{content-visibility:visible;contain-intrinsic-size:none}
 .nq2-svc{margin-top:52px}
 .nq2-viewport{display:flex;gap:16px;align-items:stretch;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:4px;padding:18px 4px 28px;margin:-8px -4px 0;cursor:grab;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
@@ -70,7 +66,7 @@ section.nq-services-section{content-visibility:visible;contain-intrinsic-size:no
   .nq2-dot.is-active>span{width:26px}}
 @media(forced-colors:active){.nq2-dot>span{background:ButtonText;opacity:.35}.nq2-dot.is-active>span{opacity:1}}
 @media print{.nq2-viewport{flex-wrap:wrap;overflow:visible;padding:0;margin:0}.nq2-card{flex-basis:calc((100% - 16px)/2);height:auto;min-height:360px;box-shadow:none}.nq2-controls{display:none}}
-/* Gemini Fix 23 (V2): client reviews strip - transparent author block, golden stars */
+
 .nqrev-viewport{overflow:hidden;margin-top:40px;padding:16px 2px 20px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
 .nqrev-track{display:flex;width:max-content;will-change:transform;animation:nqrev-scroll 55s linear infinite}
 .nqrev-set{display:flex;gap:24px;padding-right:24px;align-items:stretch}
@@ -92,7 +88,7 @@ section.nq-services-section{content-visibility:visible;contain-intrinsic-size:no
 @media(hover:none){.nqrev-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.nqrev-card{transition:none}.nqrev-card:hover{transform:none}}
 
-/* 18 Dec 2026 issue fixes */
+
 .big,.giant-mail,.giant-mail span{overflow-wrap:anywhere;word-break:normal;hyphens:none}
 .contact-card .big,.card .big{font-size:clamp(1rem,2.2vw,1.35rem);line-height:1.35}
 .giant-mail{font-size:clamp(1.4rem,4.5vw,3.2rem)}
@@ -105,14 +101,14 @@ section.nq-services-section{content-visibility:visible;contain-intrinsic-size:no
 .author-articles a{display:block;padding:16px 18px;margin:10px 0;border:1px solid rgba(18,53,91,.14);border-radius:16px;background:#fff;text-decoration:none;font-weight:700}
 @media(max-width:640px){.ai-section{padding:48px 0}.giant-mail{font-size:clamp(1.15rem,7vw,1.8rem)}}
 
-/* 18 Dec 2026 verification fixes v2 */
+
 .hero *, .hero .reveal, section:first-of-type .reveal{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
 .contact-cards .big, .contact-card .big, article .big{font-size:clamp(.82rem,1.35vw,1.05rem)!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:keep-all!important;letter-spacing:-.02em}
 .author-articles{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .author-articles a{display:flex!important;align-items:center;min-height:92px;padding:20px!important;border-radius:18px!important;box-shadow:0 10px 30px rgba(18,53,91,.08);font-size:1rem;line-height:1.35}
 @media(max-width:640px){.contact-cards .big,.contact-card .big,article .big{font-size:.86rem!important}.author-articles{grid-template-columns:1fr}}
 
-/* 18 Dec 2026 accessibility fixes */
+
 .nq2-body .nq2-title{display:block;margin:0;min-height:52px;font-size:23px;line-height:26px;font-weight:700;letter-spacing:-.02em;color:#111111;text-wrap:balance;overflow-wrap:break-word}
 footer{color:#D7EDFA!important}
 footer .foot-watermark{color:rgba(255,255,255,.42)!important}
