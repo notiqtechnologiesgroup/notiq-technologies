@@ -91,3 +91,16 @@ section.nq-services-section{content-visibility:visible;contain-intrinsic-size:no
 @media(max-width:767px){.nqrev-viewport{margin-top:20px}.nqrev-track{animation-duration:45s}.nqrev-set{gap:16px;padding-right:16px}.nqrev-card{flex-basis:min(300px,calc(100vw - 48px));min-height:0;padding:24px;gap:20px}.nqrev-quote{font-size:16px}}
 @media(hover:none){.nqrev-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.nqrev-card{transition:none}.nqrev-card:hover{transform:none}}
+
+/* 18 Dec 2026 issue fixes */
+.big,.giant-mail,.giant-mail span{overflow-wrap:anywhere;word-break:normal;hyphens:none}
+.contact-card .big,.card .big{font-size:clamp(1rem,2.2vw,1.35rem);line-height:1.35}
+.giant-mail{font-size:clamp(1.4rem,4.5vw,3.2rem)}
+.reveal{transition-duration:.35s!important}
+.hero .reveal,.hero-visual.reveal{opacity:1!important;transform:none!important}
+.sample-note{display:inline-block;margin:10px 0 0;padding:6px 10px;border:1px solid rgba(22,119,200,.35);border-radius:999px;font-size:.82rem;font-weight:600;color:#1677c8;background:rgba(22,119,200,.08)}
+.ai-section{padding:72px 0}
+.ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+.ai-card{border:1px solid rgba(18,53,91,.14);border-radius:18px;padding:20px;background:#fff}
+.author-articles a{display:block;padding:16px 18px;margin:10px 0;border:1px solid rgba(18,53,91,.14);border-radius:16px;background:#fff;text-decoration:none;font-weight:700}
+@media(max-width:640px){.ai-section{padding:48px 0}.giant-mail{font-size:clamp(1.15rem,7vw,1.8rem)}}
