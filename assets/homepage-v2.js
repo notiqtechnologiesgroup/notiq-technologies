@@ -89,12 +89,8 @@
     // Hero timeline: proof -> headline -> lead -> actions -> dashboard.
     var heroDash=document.querySelector('.hero .dash');
     var heroTl=gsap.timeline({defaults:{ease:'power3.out'}});
-    heroTl
-      .from('.hero .proof-pill',{autoAlpha:0,y:14,duration:.55})
-      .from('.hero h1',{autoAlpha:0,y:34,duration:.85},'-=.32')
-      .from('.hero .lead',{autoAlpha:0,y:24,duration:.7},'-=.52')
-      .from('.hero .cta-row > *',{autoAlpha:0,y:18,duration:.55,stagger:.08},'-=.42')
-      .from('.hero .hero-meta, .hero .svc-strip',{autoAlpha:0,y:12,duration:.5,stagger:.08},'-=.34');
+    // Hero text must be readable immediately for LCP; no entrance fade.
+    gsap.set('.hero .proof-pill,.hero h1,.hero .lead,.hero .cta-row > *,.hero .hero-meta,.hero .svc-strip',{autoAlpha:1,y:0,clearProps:'transform'});
     if(heroDash){
       heroTl.fromTo(heroDash,{autoAlpha:0,y:44,scale:.985},{autoAlpha:1,y:0,scale:1,duration:.95,onComplete:function(){heroDash.classList.add('in');}},'-=.28');
       // Gentle depth while leaving the hero; scrubbed transform only.
